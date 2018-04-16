@@ -1,0 +1,3 @@
+bpdcc : Blockchain Privée de Documents Certifiés Conformes
+
+Cette application permet l'utilisation d'une liste chaînée de blocs contenant des documents signés numériquement.
