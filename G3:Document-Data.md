@@ -20,6 +20,11 @@ La communication inter-nœuds doit permettre de :
 2. Valider la conformité du document soumis
 
 #### Développement
+Soit **n** le nombre total de nœuds au sein d'un réseau privé.    
+Soit **v** la liste des voisins d'un nœud.
+
+Soit **n1** un nœud du réseau, **n1** souhaite soumettre un document au réseau pour l'intégrer à la *blockchain*.  
+
 
 
 ### Structure de la section *data*
