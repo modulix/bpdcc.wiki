@@ -5,7 +5,7 @@ Authors : Cédric Prezelin
 Version : 1.0
 ```
 
-## Besoin et objectif
+## Besoins et objectif
 Ce document vise à décrire la structure de la section **data** d'un bloc au sein de la *bpdcc*.  
 Le besoin s'exprime en deux points primordiaux :  
 * l'expression de l'intégrité des documents à travers la blockchain.
