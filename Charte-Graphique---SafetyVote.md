@@ -5,32 +5,51 @@
 ### Principales
 
 **Noir**
+
 C. 0% M. 0% J. 0% N. 100%
+
 R. 0% V. 0% B. 0%
+
 #282525
+
 ![Noir](https://www.colorhexa.com/282525.png)
 
 **Gris**
+
 C. 0% M. 0% J. 0% N. 35%
+
 R. 182% V. 182% B. 182%
+
 #b6b6b6
+
 ![Gris](https://www.colorhexa.com/b6b6b6.png)
 
 **Blanc**
+
 C. 0% M. 0% J. 0% N. 0%
+
 R. 255% V. 255% B. 255%
+
 #ffffff
+
 
 ### Secondaires
 
 **Rouge**
+
 R. 189% V. 18% B. 0%
+
 #BD1200
+
 ![Rouge](https://www.colorhexa.com/bd1200.png)
 
+
 **Bleu**
+
 R. 14% V. 69% B. 138%
+
 #0E458A
+
 ![Bleu](https://www.colorhexa.com/0e458a.png)
 
 ## Logotypes
