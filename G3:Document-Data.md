@@ -7,7 +7,7 @@ Version : 1.0
 
 ## Besoins 
 Les deux besoins sont :  
-• la communication inter-nœuds pour l'ajout et l'approbation d'un nouveau document
+• la communication inter-nœuds pour l'ajout et l'approbation d'un nouveau document  
 • La définition de la structure de la section *data* au sein d'un bloc  
 
 ## Développement
