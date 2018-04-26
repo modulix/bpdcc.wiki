@@ -3,8 +3,10 @@ init :
 test()
 
 get-list()
+_Récupère la liste des paires à un noeud les plus proches avec exceptions_
 
 get-info()
+_Récupère les informations de **un** noeud pour vérifier chaque élément de get-list()_
 
 election
 
