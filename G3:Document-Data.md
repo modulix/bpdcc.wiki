@@ -35,3 +35,9 @@ La section `data` doit permettre :
 * L'expression de l'accès aux documents.  
 
 #### Développement
+Liste des éléments :  
+• `title` : Titre du document  
+• `hash`: Correspond au hash du document voulant être intégré à la *blockchain*  
+• `source`: enregistrement DNS A permettant d'accéder au document  
+
+
