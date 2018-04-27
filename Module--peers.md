@@ -1,4 +1,3 @@
-# Module /peers
 
 	Authors : Guillaume Forgue, Frédéric Lauzin, Léa Deschamps, Camille Orgambide
 	Version : 0.1
