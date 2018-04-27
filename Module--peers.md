@@ -1,6 +1,6 @@
 # Module /peers
 
-	Authors : Guillaule Forgue, Frédéric Lauzin, Léa Deschamps, Camille Orgambide
+	Authors : Guillaume Forgue, Frédéric Lauzin, Léa Deschamps, Camille Orgambide
 	Version : 0.1
 
 Ce document spécifie les différentes fonctions liées aux peers et leurs utilités. 
