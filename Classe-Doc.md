@@ -1,5 +1,0 @@
-nom :
-
-vote :
-
-date :
