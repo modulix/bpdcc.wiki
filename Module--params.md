@@ -4,8 +4,6 @@
 
 Ce document spécifie les différentes fonctions liées aux paramètres et leurs utilités. 
 
-## Structure d'un bloc
-
 
 
 ## Définition de la classe 
